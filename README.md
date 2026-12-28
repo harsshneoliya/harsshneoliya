@@ -1,6 +1,6 @@
 ### Hi there, I'm Harssh Neolia 👋
 
-I'm a ** Network Engineer** at **Capgemini** (Cisco TAC operations), currently transitioning into **Cloud Engineering, DevOps, and Backend Development (Go)**.
+I'm a **Network Engineer** at **Capgemini** (Cisco TAC operations), currently transitioning into **Cloud Engineering, DevOps, and Backend Development (Go)**.
 
 I spend my time troubleshooting enterprise networks, automating workflows with Linux & scripts, and building hands-on cloud infrastructure labs.
 
